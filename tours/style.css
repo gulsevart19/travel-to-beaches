@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+   box-sizing: border-box;
+}
+
+
+.navbar{
+    display: flex;
+    align-items: center;
+     justify-content: space-around;
+     padding: 0px 20px;
+}
+.wrap-ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.wrap-ul li{
+    list-style: none;
+}
+li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: #0B2727;
+}
+.orangeli{
+    font-size: 18px;
+    color: #FAA935;
+}
+.button1{
+    padding: 10px 15px;
+    border-radius: 50px;
+    border: none;
+    font-size: 16px;
+    color: white;
+    background-color: #FAA935;
+    
+}
+/* section1 */
+.part{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.button2{
+    padding: 10px 10px;
+    border: none;
+    border-radius: 20px;
+     background-color: #FAA935;
+     font-size: 18px;
+     font-family: "Island Moments", cursive;
+}
+.section1{
+    width: 20%;
+}
+.section2{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bolim{
+    margin-top: 148px;
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.man{
+    position: relative;
+    bottom: 40px;
+}
+.paris{
+    position: relative;
+    top: 40px;
+}
+.part1{
+    width: 30%;
+    border-radius: 30px;
+    box-shadow: 5px 5px 8px black;
+    height: 78px;
+    align-items: center;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-left: 290px;
+}
+.location{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* section3 */
+.orange{
+    width: 262px;
+    box-shadow:5px 5px 5px 0px orange;
+    height: 182px;
+    border: none;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+}
+.section3{
+    display: flex;
+    gap: 90px;
+    margin-top: 100px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.section3 > div > h4 {
+    font-family: "Island Moments", cursive;
+    color: #EE6E6E;
+    font-size: 16px;
+}
+.inside{ 
+     align-items: center;
+    display: flex; 
+    gap: 20px;
+}
+.section4{
+    margin-top: 100px;
+    flex-wrap: wrap;
+}
+.button3{
+    padding: 20px 30px;
+    border: none;
+    border-radius: 16px;
+    color: #0B2727;
+    background-color: #FAA935;
+     font-family: "Island Moments", cursive;
+}
+
+.pictures{
+    display: flex;
+    gap: 13px;
+}
+.dubai{
+    position: relative;
+    bottom: 50px;
+}
+.pictures{
+    margin-left: 300px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.boxes{
+    display: flex;
+    gap: 50px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.tags{
+    width: 60%;
+}
+.section5{
+    display: flex;
+    align-items: center;
+    gap: 58px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.section6{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    margin-right: 190px;
+}
+.tag2{
+    margin-left: 300px;
+}
+.button3{
+    margin-left: 300px;
+}
+.man1{
+    width: 20%;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+.wrapimage{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+}
+.aboutpeople{
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 75px;
+}
+.section8{
+    background-image: url(../assets/images/babyblue.png);
+    width: 100%;
+    height: 364px;
+    margin-top: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.input{
+    padding: 10px 50px 10px 10px;
+    border-radius: 16px;
+    border: none;margin-top: 30px;
+    margin-bottom: 15px;
+}
+.funnyman{
+    width: 300px;
+}
+.wrapicons{
+    display: flex;
+    gap: 30px;
+    margin-top: 15px;
+}
+.footer{
+    display: flex;align-items: center;gap: 124px; justify-content: space-evenly; flex-wrap: wrap;
+}
+.taggs{
+    margin-top: 10px;
+}
+@media (max-width: 300px){
+    .inside{
+        gap: 5px;
+        flex-direction: column;
+    }
+    .footer{
+        gap: 20px;
+        justify-content: center
+    }
+    .section8{
+    background-image: url(../assets/images/babyblue.png);
+    width: 300px;
+    height: 500px;
+    margin-top: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    gap: 0px;
+    flex-wrap: wrap;
+}
+    .aboutpeople{
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 10px;
+}
+    .man1{
+    width: 100%;
+    margin-bottom: 0px;
+}
+    .tag2{
+    margin-left:0px;
+}
+.button3{
+    margin-left:0px;
+}
+    .section6 img{
+   width: 300px;
+}
+    .tags{
+        width: 100%;
+    }
+    .section5{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+    .boxes{
+    display: flex;
+    gap: 10px;
+    margin-top: px;
+}
+.mangood{
+    width: 300px;
+}
+    .dubai{
+    position: relative;
+    bottom: 30px;
+}
+.tailand{
+     position: relative;
+    bottom: 70px;
+}
+.australia{
+     position: relative;
+    bottom: 40px;
+}
+    .section4{
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+.pictures{
+    margin-left: 0px;
+    margin-top: 0px;
+}
+.pictures img{
+    width: 130px;
+}
+.inside{
+    margin-left: 0px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+    .navbar{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+     padding: 0px;
+}
+.wrap-ul{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-direction: column;
+}
+.section1{
+    width: 90%;
+}
+.bolim{
+    width: 100%;
+    margin-top: 30px;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+.section2{
+    display: flex;width: 100%;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.man{
+    width: 80px;
+}
+.ocean{
+     width: 80px;
+}
+.paris{
+    
+    width: 80px;
+}
+.part1{
+    width: 60%;
+    border-radius: 30px;
+    box-shadow: 5px 5px 8px black;
+    height: 20%;
+    gap: 30px;
+    margin-left:0px;
+    flex-direction: column ;
+}
+.location{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:0px;
+}
+.section3{
+    display: flex;
+    gap: 30px;
+    margin-top: 100px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+}
